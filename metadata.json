@@ -1,0 +1,8 @@
+
+{
+  "name": "Upcycling Boots - Luxury Cowboy Handbags",
+  "description": "Exclusive boutique for unique handbags handcrafted from authentic vintage cowboy boots. California luxury meets artisanal craftsmanship.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
